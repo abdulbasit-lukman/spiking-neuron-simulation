@@ -142,7 +142,7 @@ figures in `results/` (SVG + PNG) and `results/summary.json`. Random
 seed is fixed (42), so results are reproducible. Runtime is a few
 seconds.
 
-## What I learned
+## Key takeaways
 
 - A neuron is, to first approximation, a leaky integrator: input
   charges the membrane, leak pulls it back to rest, and a spike is a

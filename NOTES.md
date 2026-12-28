@@ -1,6 +1,4 @@
-# Defence notes — LIF spiking-neuron simulation
-
-Plain-language explanations so I can defend every part of this project.
+# Design notes
 
 ## The one-sentence version
 I simulated the standard mathematical model of a neuron — a leaky
